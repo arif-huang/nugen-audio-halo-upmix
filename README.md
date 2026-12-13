@@ -123,3 +123,4 @@ Yes, the plug-in window includes preset management. Save named presets for recur
 Halo Upmix and Nugen Audio are trademarks of their respective owner. Windows is a trademark of Microsoft Corporation. Plug-in behavior depends on the host DAW and its multichannel bus handling.
 
 <!-- m:5fba9a4400 -->
+
